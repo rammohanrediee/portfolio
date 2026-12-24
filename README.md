@@ -56,6 +56,12 @@ npm run build
 npm run preview
 ```
 
+### Google Analytics 4
+
+The public web stream ID is in `frontend/.env.production`. Override `VITE_GA_MEASUREMENT_ID` at build time to change streams or set it to an empty string to disable analytics. After deployment, visit the site and check **Reports → Realtime** in [Google Analytics](https://analytics.google.com/).
+
+Only production builds on `rammohanreddy.dev` and `www.rammohanreddy.dev` load the tag. It tracks page views automatically and can set cookies on load. Review visitor consent requirements before deployment.
+
 ## Repository structure
 
 ```text
