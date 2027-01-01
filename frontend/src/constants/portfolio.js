@@ -6,9 +6,11 @@ export const PROFILE = {
   issue: "ISSUE #04",
   bio:
     "A passionate full stack engineer with a love for creating innovative solutions and turning ideas into reality. I enjoy working with cutting-edge technologies and continuously learning new tools to solve complex problems.",
-  currentlyBuilding: "TAL",
+  currentlyBuilding: "Tapsey",
   currentlyBuildingNote: "a job-search workspace",
   githubUsername: "rammohanrediee",
+  openToWork:
+    "I'm open to junior Python backend and applied AI roles, remote or in Hyderabad/Bangalore. I'm based in India.",
 };
 
 // --- Social and project links ---
@@ -18,10 +20,13 @@ export const LINKS = {
   email: "mailto:krammohan8845@gmail.com",
   voicePortfolio: "#voice-portfolio",
   projectRepos: {
-    tal: "https://github.com/rammohanrediee/TAL",
+    tapsey: "https://github.com/rammohanrediee/Tapsey",
     cvlens: "https://github.com/rammohanrediee/cvlens",
     peermock: "https://github.com/rammohanrediee/PeerMock",
     orbitdesk: "https://github.com/rammohanrediee/orbitdesk-customer-support-agent",
+  },
+  projectDemos: {
+    tapsey: "https://tal-steel.vercel.app",
   },
   orbitdesk: "#",
   peermock: "#",

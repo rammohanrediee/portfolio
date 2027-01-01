@@ -30,6 +30,7 @@
 .intro-title { font-weight: 750; margin-bottom: 32px; line-height: 1.06; letter-spacing: -.055em; }
 .intro-copy p { font-weight: 550; color: var(--text); font-size: clamp(17px, 1.65vw, 22px); line-height: 1.65; }
 .intro-copy p + p { margin-top: 16px; }
+.intro-open { font-weight: 650; }
 .journey-link { font-size: 18px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 24px; }
 .journey-link span { color: var(--color-accent); }
 .intro-social { display: flex; gap: 4px; margin-left: -10px; color: var(--text-2); }

@@ -1,6 +1,6 @@
 # Ram Mohan Reddy — Portfolio
 
-A personal portfolio featuring selected full-stack and applied AI projects, an introduction, and a GitHub contributions view.
+This repository is the source for [rammohanreddy.dev](https://rammohanreddy.dev), Ram Mohan Reddy K’s personal portfolio. The site introduces his work as a Python backend and applied AI developer, shows selected projects, and links to GitHub, X, and email.
 
 ## About
 
@@ -8,7 +8,7 @@ I’m Ram Mohan Reddy, a Python backend and applied AI engineer based in Bangalo
 
 ## Featured projects
 
-- **TAL** — A career workspace for job applications and career conversations.
+- **Tapsey** — A career workspace for job applications and career conversations. [Live demo](https://tal-steel.vercel.app) · [Source](https://github.com/rammohanrediee/Tapsey)
 - **CVLens** — Compares a résumé with a job description and connects matches to supporting evidence.
 - **PeerMock** — A mock interview practice and booking experience.
 - **OrbitDesk** — A support documentation search experience focused on grounded answers.
@@ -71,6 +71,7 @@ frontend/  React and Vite application
 
 ## Links
 
-- [GitHub](https://github.com/rammohanreddiee)
+- [Site](https://rammohanreddy.dev)
+- [GitHub](https://github.com/rammohanrediee)
 - [X](https://x.com/lone_warrior_49)
 - [Email](mailto:krammohan8845@gmail.com)

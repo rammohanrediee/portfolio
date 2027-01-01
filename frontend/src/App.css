@@ -38,6 +38,7 @@ html { scrollbar-gutter: stable; }
 .project-heading h3 { font-size: 25px; letter-spacing: -.04em; line-height: 1.15; }
 .work-entry > p { color: var(--color-secondary); line-height: 1.6; }
 .source-link, summary { display: inline-block; margin-top: 12px; color: var(--color-accent); font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 16px; }
 summary { cursor: pointer; display: list-item; width: fit-content; }
 .demo { padding: 16px 0; overflow-wrap: anywhere; }
 .demo-label { margin-bottom: 12px; }
@@ -67,7 +68,7 @@ dialog p { font-size: 14px; }
 @media (max-width: 520px) {
   .work-grid { grid-template-columns: minmax(0,1fr); gap: 10px; }
   .work-entry { display: grid; grid-template-columns: minmax(0,.65fr) minmax(0,1fr); column-gap: 12px; }
-  .project-print { grid-row: span 2; align-self: center; }
+  .project-print { grid-row: span 3; align-self: center; }
   .project-heading { margin-top: 0; }
 }
 
