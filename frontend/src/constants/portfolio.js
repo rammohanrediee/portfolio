@@ -18,6 +18,7 @@ export const LINKS = {
   github: "https://github.com/rammohanrediee",
   x: "https://x.com/lone_warrior_49",
   email: "mailto:krammohan8845@gmail.com",
+  resume: "/Ram_Mohan_Reddy_Resume.pdf",
   voicePortfolio: "#voice-portfolio",
   projectRepos: {
     tapsey: "https://github.com/rammohanrediee/Tapsey",

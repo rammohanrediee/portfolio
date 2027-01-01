@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useReducedMotion } from "framer-motion";
-import { PROFILE } from "../../constants/portfolio";
+import { LINKS, PROFILE } from "../../constants/portfolio";
 import { SocialLinks } from "./SocialLinks";
 import { MascotMark } from "./MascotMark";
 import "./Masthead.css";
@@ -62,7 +62,10 @@ export function Masthead() {
         <p className="intro-open">{PROFILE.openToWork}</p>
         <p>I build full-stack web applications in Bangalore, India. Using JavaScript, Python, React, and other technologies, I turn complex ideas into modern web apps with clean, user-friendly experiences.</p>
         <p>I learn by building. When something breaks, I figure out why, fix it, and understand the idea a little better.</p>
-        <a className="journey-link" href="#about">Explore my journey <span aria-hidden="true">→</span></a>
+        <div className="intro-actions">
+          <a className="journey-link" href="#about">Explore my journey <span aria-hidden="true">→</span></a>
+          <a className="journey-link resume-link" href={LINKS.resume} target="_blank" rel="noopener noreferrer">Resume <span aria-hidden="true">↗</span></a>
+        </div>
         <SocialLinks className="intro-social" />
       </div>
     </header>
