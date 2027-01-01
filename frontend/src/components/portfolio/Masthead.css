@@ -31,8 +31,7 @@
 .intro-copy p { font-weight: 550; color: var(--text); font-size: clamp(17px, 1.65vw, 22px); line-height: 1.65; }
 .intro-copy p + p { margin-top: 16px; }
 .intro-open { font-weight: 650; }
-.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; margin-top: 24px; }
-.journey-link { font-size: 18px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+.journey-link { font-size: 18px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 24px; }
 .journey-link span { color: var(--color-accent); }
 .intro-social { display: flex; gap: 4px; margin-left: -10px; color: var(--text-2); }
 .intro-social a { display: grid; place-items: center; width: 40px; height: 44px; }

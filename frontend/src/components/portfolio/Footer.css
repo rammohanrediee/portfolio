@@ -16,7 +16,15 @@
 .site-footer-identity h2 { font-size: 32px; line-height: 1.2; letter-spacing: -.05em; font-weight: 700; color: #e8e6e4; }
 .site-footer-identity p { margin-top: 16px; font-size: 15px; }
 .site-footer nav, .site-footer-social { display: flex; gap: 16px; align-items: center; }
+.site-footer nav { flex-wrap: wrap; }
 .site-footer nav a { font-weight: 500; }
+.site-footer-resume {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
 .site-footer-social, .site-footer-meta > :last-child { justify-self: end; }
 .site-footer-social a { display: inline-grid; place-items: center; min-width: 24px; min-height: 24px; }
 .site-footer-meta { margin-top: 36px; padding-top: 25px; border-top: 1px solid #343434; font-size: 14px; }

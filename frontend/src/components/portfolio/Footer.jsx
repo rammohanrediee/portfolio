@@ -16,7 +16,7 @@ export const Footer = () => (
           <a href="#about">About</a>
           <a href="#work">Projects</a>
           <a href={LINKS.email}>Contact</a>
-          <a href={LINKS.resume} target="_blank" rel="noopener noreferrer">Resume</a>
+          <a className="site-footer-resume" href={LINKS.resume} target="_blank" rel="noopener noreferrer">Resume ↗</a>
         </nav>
         <SocialLinks className="site-footer-social" />
       </div>
